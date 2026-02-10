@@ -2,9 +2,9 @@
 
 **Product Engineer** · NYC
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-2b2b2b?logo=LinkedIn&logoColor=0077B5&style=flat-square)](https://www.linkedin.com/in/jeffgreenweb/) [![Portfolio](https://img.shields.io/badge/-hirejeffgreen.com-2b2b2b?style=flat-square)](https://hirejeffgreen.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-2b2b2b?logo=LinkedIn&logoColor=0077B5&style=flat-square)](https://www.linkedin.com/in/jeffgreendev/) [![Portfolio](https://img.shields.io/badge/-hirejeffgreen.com-2b2b2b?style=flat-square)](https://www.hirejeffgreen.com/)
 
-I ship Shopify Plus storefronts for nine global brands at ABG. I also build open-source MCP servers and dev tools for working with Claude and other LLMs.
+Product Engineer at ABG, shipping Shopify Plus storefronts for nine global brands. I also build open-source MCP servers and AI-native dev tools.
 
 ---
 
@@ -16,4 +16,4 @@ I ship Shopify Plus storefronts for nine global brands at ABG. I also build open
 
 ---
 
-TypeScript · Node · Vue · React · Next.js · Postgres · Shopify · MCP
+TypeScript · Python · Node · Vue · React · Next.js · Postgres · Supabase · Claude API · MCP
