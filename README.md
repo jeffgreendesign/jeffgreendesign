@@ -4,16 +4,20 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-2b2b2b?logo=LinkedIn&logoColor=0077B5&style=flat-square)](https://www.linkedin.com/in/jeffgreendev/) [![Portfolio](https://img.shields.io/badge/-hirejeffgreen.com-2b2b2b?style=flat-square)](https://www.hirejeffgreen.com/)
 
-Product Engineer at ABG, shipping Shopify Plus storefronts for nine global brands. I also build open-source MCP servers and AI-native dev tools.
+I'm a product engineer at Authentic Brands Group, where I work on ecommerce storefronts and internal tools across a multi-brand portfolio.
+
+Outside of work, I build small tools around AI workflows, agent context, commerce operations, and making messy inputs easier to use in software.
 
 ---
 
-**[textrawl](https://github.com/jeffgreendesign/textrawl)** · Personal knowledge MCP server. Semantic search over your docs from Claude—hybrid vector + full-text with reciprocal rank fusion.
+**[textrawl](https://github.com/jeffgreendesign/textrawl)** · A personal knowledge server for AI agents. Hybrid semantic + keyword search over documents, notes, and conversations through MCP, a web dashboard, and REST API.
 
-**[logpare](https://github.com/logpare/logpare)** · Semantic log compression for LLM context windows. 10k lines → 23 templates via Drain algorithm.
+**[commerce-changeset](https://github.com/jeffgreendesign/commerce-changeset)** · A prototype for safer AI commerce operations: change proposals, risk states, approvals, execution receipts, and rollback paths.
 
-**[guardrail-sim](https://github.com/jeffgreendesign/guardrail-sim)** · Policy simulation for e-commerce. Test discount rules and shipping constraints before production.
+**[guardrail-sim](https://github.com/jeffgreendesign/guardrail-sim)** · A policy simulator for AI commerce workflows. Test pricing, discount, and rule constraints before agent actions reach production.
+
+**[mdyoink](https://github.com/jeffgreendesign/mdyoink)** · A Chrome extension that turns webpages, selections, and transcripts into clean Markdown for LLM context workflows.
 
 ---
 
-TypeScript · Python · Node · Vue · React · Next.js · Postgres · Supabase · Claude API · MCP
+TypeScript · Python · Node · React · Next.js · Vue · PostgreSQL · Shopify · Claude API · MCP · RAG · LLM tool-calling
