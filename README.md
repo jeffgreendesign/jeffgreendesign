@@ -1,23 +1,32 @@
 # Jeff Green
 
-**Product Engineer** · NYC
+I build practical AI tools for commerce, operations, and developer workflows.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-2b2b2b?logo=LinkedIn&logoColor=0077B5&style=flat-square)](https://www.linkedin.com/in/jeffgreendev/) [![Portfolio](https://img.shields.io/badge/-hirejeffgreen.com-2b2b2b?style=flat-square)](https://www.hirejeffgreen.com/)
+I like systems where AI proposes, humans approve, and every important change leaves a receipt.
 
-I'm a product engineer at Authentic Brands Group, where I work on ecommerce storefronts and internal tools across a multi-brand portfolio.
+## What I build
 
-Outside of work, I build small tools around AI workflows, agent context, commerce operations, and making messy inputs easier to use in software.
+- AI-assisted workflow tools that make changes inspectable before they ship
+- Decision-support interfaces for messy operational signals
+- Local-first tools for search, context, and agent workflows
+- Guardrails, simulations, and validation around model output
 
----
+## Featured projects
 
-**[textrawl](https://github.com/jeffgreendesign/textrawl)** · A personal knowledge server for AI agents. Hybrid semantic + keyword search over documents, notes, and conversations through MCP, a web dashboard, and REST API.
+- [`commerce-changeset`](https://github.com/jeffgreendesign/commerce-changeset) — AI-assisted commerce changesets with authorization gates, receipts, and rollback.
+- [`ops-signal-console`](https://github.com/jeffgreendesign/ops-signal-console) — synthetic ops console for reviewing signals and next actions.
+- [`textrawl`](https://github.com/jeffgreendesign/textrawl) — local-first document search and context tooling for LLM workflows.
+- [`guardrail-sim`](https://github.com/jeffgreendesign/guardrail-sim) — simulation harness for testing AI decision boundaries.
+- [`lead-enrichment-api`](https://github.com/jeffgreendesign/lead-enrichment-api) — schema-bound enrichment API demo using synthetic data.
+- [`mdyoink`](https://github.com/jeffgreendesign/mdyoink) — browser utility for turning web pages into cleaner Markdown context.
 
-**[commerce-changeset](https://github.com/jeffgreendesign/commerce-changeset)** · A prototype for safer AI commerce operations: change proposals, risk states, approvals, execution receipts, and rollback paths.
+## Current focus
 
-**[guardrail-sim](https://github.com/jeffgreendesign/guardrail-sim)** · A policy simulator for AI commerce workflows. Test pricing, discount, and rule constraints before agent actions reach production.
+- Human-in-the-loop AI systems
+- Product surfaces for agent workflows
+- Synthetic demos that show behavior without exposing private data
+- Small tools with tests, CI, and clear maintenance boundaries
 
-**[mdyoink](https://github.com/jeffgreendesign/mdyoink)** · A Chrome extension that turns webpages, selections, and transcripts into clean Markdown for LLM context workflows.
+## Elsewhere
 
----
-
-TypeScript · Python · Node · React · Next.js · Vue · PostgreSQL · Shopify · Claude API · MCP · RAG · LLM tool-calling
+- Portfolio: https://hirejeffgreen.com
